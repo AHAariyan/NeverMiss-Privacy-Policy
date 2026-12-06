@@ -39,7 +39,7 @@
 <p class="meta">Effective date: 6 December 2026 · App: Never Miss (Android, package <code>com.matrabhed.nevermiss</code>)</p>
 
 <div class="summary">
-  <p><strong>In short:</strong> Never Miss repeats the notifications that matter to you until you see them. To do that it reads your notifications <strong>on your phone</strong> and compares them with the rules you set. Only notifications that match a rule are kept, <strong>on your phone</strong>, and they are deleted 7 days after their reminders end. <strong>No notification content ever leaves your phone.</strong> There is no account, no server of ours and no advertising. The app sends anonymous usage statistics and crash reports, which never contain message text or names. You can turn them off at any time in the app.</p>
+  <p><strong>In short:</strong> Never Miss repeats the notifications that matter to you until you see them. To do that it reads your notifications <strong>on your phone</strong> and compares them with the rules you set. Only notifications that match a rule are kept, <strong>on your phone</strong>, and they are deleted 7 days after their reminders end. <strong>No notification content ever leaves your phone.</strong> There is no account, no server of ours and no advertising. The app sends anonymous usage statistics and crash reports, which never contain message text or names. They are part of how the app works and are always on.</p>
 </div>
 
 <h2>1. Who we are</h2>
@@ -62,7 +62,7 @@
   <tr><td>"Recent": who recently notified you, as a name (a contact, group or sender, as shown in the notification) and the app. <strong>Never the message text.</strong></td><td>So you can add them to a rule with one tap</td><td>24 hours, then deleted automatically</td></tr>
   <tr><td>Tasks you make from a message ("Make it a task"): a title made of the sender and the text, the app it came from, and your reminder settings</td><td>To keep reminding you until you tick the task Done</td><td>Until you delete it, or 7 days after you mark it Done</td></tr>
   <tr><td>Your rules: chosen apps, people, words, "never for" words and sound settings</td><td>To decide which notifications matter</td><td>Until you delete the rule or the app</td></tr>
-  <tr><td>Settings: quiet hours, the usage-statistics switch, Pro status</td><td>Your preferences</td><td>Until you delete the app</td></tr>
+  <tr><td>Settings: quiet hours, Pro status</td><td>Your preferences</td><td>Until you delete the app</td></tr>
 </table></div>
 <p>This data is <strong>never uploaded to us or to anyone else</strong>, and we have no way to see it. It is excluded from Android cloud backup and from device-to-device transfer, so it never leaves the phone that way either.</p>
 
@@ -75,7 +75,7 @@
 <p>Google's ML Kit library may also contact Google to receive model updates and send Google technical information about how the library performs. See <a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>.</p>
 
 <h2>5. Usage statistics and crash reports</h2>
-<p>To learn which features help, where people get stuck and why the app crashes, Never Miss uses Google Analytics for Firebase and Firebase Crashlytics, both provided by Google. This is on by default. You can turn it off at any time in the app: Settings → <em>Usage stats and crash reports</em>.</p>
+<p>To learn which features help, where people get stuck and why the app crashes, Never Miss uses Google Analytics for Firebase and Firebase Crashlytics, both provided by Google. Usage statistics and crash reports are part of how the app works: they are always on, with no setting to turn them off, and they are how we find and fix problems quickly. Settings → <em>Usage stats and crash reports</em> describes what is sent.</p>
 <p>These reports contain <strong>codes and counts for what happened in the app</strong>, never notification text, titles, names, your rules' people or words, or which apps you picked. Examples: a setup step was viewed, access was granted, a rule was saved (only counts such as how many apps, people and words it has, and its on/off settings), a reminder fired (its number), how a reminder ended (for example "seen" or "opened"), a task or calendar button was used, the Pro screen was opened and a purchase succeeded or was cancelled. The app also sets three properties: whether you have Pro, how many rules you have (up to 10), and your phone's maker family.</p>
 <p>One exception, in crash reports only: if the app fails to read a notification, the error report names the <strong>package name of the app</strong> that posted it (for example <code>com.example.chat</code>), so we can fix it for that app. It never includes the notification's content.</p>
 <p>Firebase also collects standard technical information: device model, Android version, app version, country, and a random app-instance identifier. Crash reports contain the technical state of the app when it crashed. Google processes this data under its own <a href="https://policies.google.com/privacy">privacy policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>. Never Miss does not use the advertising ID.</p>
@@ -102,7 +102,7 @@
 <p>Never Miss has no account, so there is no profile on our side to close. You can delete everything yourself, at any time:</p>
 <ul>
   <li><strong>Kept notifications, Recent, tasks, rules and settings</strong> live only on your phone. Delete them by uninstalling Never Miss, or in Android Settings → Apps → Never Miss → Storage → <em>Clear storage</em>. You can also delete single rules and tasks in the app.</li>
-  <li><strong>Usage statistics and crash reports</strong>: in Never Miss, open Settings and turn off <em>Usage stats and crash reports</em>. This stops collection and resets the random app-instance identifier, so statistics already sent can no longer be linked to your phone. Google keeps analytics data for a limited period and then deletes it automatically.</li>
+  <li><strong>Usage statistics and crash reports</strong> are part of how the app works and stop only when you uninstall Never Miss. They are linked only to a random app-instance identifier, never to your name, account or advertising ID, and uninstalling removes that identifier from your phone. Google keeps analytics data for a limited period and then deletes it automatically. To ask for deletion sooner, email us (below).</li>
   <li><strong>Ask us</strong>: email <a href="mailto:abdulhady.aariyan@gmail.com?subject=Never%20Miss%20data%20deletion%20request">abdulhady.aariyan@gmail.com</a> with the subject "Never Miss data deletion request". We will reply within 30 days and delete any data we hold that can be linked to you.</li>
 </ul>
 
